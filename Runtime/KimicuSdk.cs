@@ -128,7 +128,7 @@ namespace Kimicu.Games
             if (!IsAvailable)
                 return Task.FromException<string>(new InvalidOperationException("Load the Kimicu browser adapter before Unity."));
             if (action != "init" && Current == null)
-                return Task.FromException<string>(new InvalidOperationException("Await Kimicu.InitAsync() first."));
+                return Task.FromException<string>(new InvalidOperationException("Await KimicuSdk.InitAsync() first."));
             do { serial = serial == Int32.MaxValue ? 1 : serial + 1; } while (Pending.ContainsKey(serial));
             int id = serial;
             var source = new TaskCompletionSource<string>();
