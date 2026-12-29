@@ -1,0 +1,8 @@
+{
+  "name": "Kimicu.Games.Editor",
+  "rootNamespace": "Kimicu.Games.Editor",
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Kimicu.Games.Samples",
+  "rootNamespace": "Kimicu.Games.Samples",
+  "references": [
+    "Kimicu.Games"
+  ]
+}

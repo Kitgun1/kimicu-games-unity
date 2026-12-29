@@ -1,0 +1,33 @@
+{
+  "name": "online.kimicu.games",
+  "version": "1.0.0",
+  "displayName": "Kimicu Games SDK",
+  "description": "Unity WebGL integration for Kimicu Games and Playgama exports. Saves, game events, rewarded ads, multiplayer rooms and automatic WebGL setup.",
+  "unity": "6000.0",
+  "author": {
+    "name": "Kimicu",
+    "url": "https://games.kimicu.online"
+  },
+  "keywords": [
+    "kimicu",
+    "webgl",
+    "sdk",
+    "playgama"
+  ],
+  "documentationUrl": "https://games.kimicu.online/docs/unity",
+  "changelogUrl": "https://github.com/Kitgun1/kimicu-games-unity/blob/main/CHANGELOG.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kitgun1/kimicu-games-unity.git"
+  },
+  "dependencies": {
+    "com.unity.modules.jsonserialize": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Start and pause",
+      "description": "Minimal connection, visibility, audio and first interactive frame. Attach the component to your existing first menu.",
+      "path": "Samples~/StartAndPause"
+    }
+  ]
+}
